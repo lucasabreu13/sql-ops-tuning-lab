@@ -1,0 +1,28 @@
+{
+  "queries": [
+    {
+      "name": "orders_by_status",
+      "table": "orders",
+      "filters": ["status", "created_at"],
+      "avg_duration_ms": 840,
+      "logical_reads": 145000,
+      "calls_per_hour": 180
+    },
+    {
+      "name": "customer_by_email",
+      "table": "customers",
+      "filters": ["email"],
+      "avg_duration_ms": 65,
+      "logical_reads": 2400,
+      "calls_per_hour": 320
+    },
+    {
+      "name": "inventory_low_stock",
+      "table": "products",
+      "filters": ["stock_quantity", "min_stock"],
+      "avg_duration_ms": 390,
+      "logical_reads": 42000,
+      "calls_per_hour": 24
+    }
+  ]
+}

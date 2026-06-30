@@ -1,0 +1,9 @@
+[project]
+name = "sql-ops-tuning-lab"
+version = "0.1.0"
+description = "SQL operational tuning analyzer"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
